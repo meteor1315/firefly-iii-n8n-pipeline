@@ -130,7 +130,7 @@ Avant toute écriture, n8n compare les opérations bancaires avec l'API REST de 
 - **Stack Firefly III + MariaDB + sidecars Tailscale (installation en 1 commande, 0 port ouvert + guide Enable Banking) :**  
   👉 **[https://github.com/meteor1315/firefly-iii](https://github.com/meteor1315/firefly-iii)** *(dossier `deploy/tailscale-stack`)*
 - **Template complet du workflow n8n 3.0 (Enable Banking + synchro différentielle Firefly III + Data Table + TypeSafe AI) :**  
-  ⏳ *Actuellement en cours de relecture chez **n8n Creators** : je partagerai le lien public directement ici dès sa publication !*
+  👉 **[Classify bank expenses from Enable Banking with TypeSafe AI and Firefly III sur n8n.io](https://n8n.io/workflows/26209-classify-bank-expenses-from-enable-banking-with-typesafe-ai-and-firefly-iii/)** *(template officiel n8n Creators `#26209`)*
 
 ---
 
